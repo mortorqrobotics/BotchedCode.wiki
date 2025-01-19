@@ -1,3 +1,3 @@
-# Class containing definitions
-## Has the controls 
-## Has the auto chooser
+# Class creating objects and configuring bindings
+## Binds controls 
+## Contains the auto chooser
