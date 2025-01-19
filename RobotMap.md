@@ -1,1 +1,1 @@
-# Contains definitions
+# Holds robot constants
